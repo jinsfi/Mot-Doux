@@ -1,0 +1,25 @@
+<h1>Report a mistake</h1>
+<p>Thank you for helping. Tell us what’s wrong, and we’ll check it.</p>
+<form id="report" hidden>
+<div id="known" class="word" hidden><span>Word</span><strong id="known-word" lang="fr"></strong></div>
+<div id="unknown"><label for="word">Which word?</label><input id="word" type="text" maxlength="60" autocapitalize="none" autocorrect="off" spellcheck="false"></div>
+<fieldset>
+<legend>What’s wrong?</legend>
+<label><input type="radio" name="kind" value="The meaning"> The meaning</label>
+<label><input type="radio" name="kind" value="The article or gender"> The article or gender</label>
+<label><input type="radio" name="kind" value="The example sentence"> The example sentence</label>
+<label><input type="radio" name="kind" value="The audio"> The audio</label>
+<label><input type="radio" name="kind" value="Something else"> Something else</label>
+</fieldset>
+<label for="details">Details <span class="optional">(optional)</span></label>
+<textarea id="details" rows="4" maxlength="800"></textarea>
+<button type="submit">Write the email</button>
+<p class="note">This opens your email app with the message ready. Nothing is sent until you tap Send.</p>
+<p id="status" role="status"></p>
+</form>
+<div id="fallback" hidden>
+<p>No email app opened? Send this text to <a href="mailto:{{email}}">{{email}}</a>:</p>
+<pre id="message"></pre>
+</div>
+<noscript><p>Please write to <a href="mailto:{{email}}">{{email}}</a> with the word and what’s wrong.</p></noscript>
+<script src="/mot-doux/report.js"></script>
