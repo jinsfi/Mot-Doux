@@ -3,7 +3,7 @@ import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 
 const EMAIL = 'random-345@outlook.fr';
 const UPDATED = '28 December 2026';
-const BASE = '/mot-doux/';
+const BASE = '/Mot-Doux/';
 
 const pages = {
   index: ['Mot Doux', 'Learn French from your Lock Screen. New words through the day, each with an example sentence.', ''],
